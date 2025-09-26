@@ -106,77 +106,82 @@ graph LR
   T2 --> T5
 
   %% =======================
-  %% Fase 7.3 - Implementación
+  %% Fase 7.3 - Implementación / Sprint 2
   subgraph F7_3_Implementacion["Fase 7.3 - Implementación"]
     style F7_3_Implementacion fill:#fff3e0,stroke:#000,stroke-width:1px
-    T8[T8 - Gestión de usuarios]
-    T9[T9 - Catálogo de películas]
-    T10[T10 - Carrito de compras]
-    T11[T11 - Procesamiento compras]
-    T12[T12 - CRUD películas]
-    T13[T13 - Integración backend-frontend]
-    T14[T14 - Envío de correos]
+    T8[T8 - Definir Archivo Arquitectura - Integración IA]
+    T9[T9 - Gestión de usuarios]
+    T10[T10 - Catálogo de películas]
+    T11[T11 - Carrito de compras]
+    T12[T12 - Procesamiento compras]
+    T13[T13 - CRUD películas]
+    T14[T14 - Integración backend-frontend]
+    T15[T15 - Envío automático de correos]
   end
 
+  %% Dependencias
   T4 --> T8
-  T5 --> T8
-  T7 --> T8
-  T4 --> T9
+  T8 --> T9
   T5 --> T9
-  T8 --> T10
-  T9 --> T10
-  T8 --> T11
+  T7 --> T9
+
+  T4 --> T10
+  T5 --> T10
+  T9 --> T11
   T10 --> T11
-  T8 --> T12
-  T5 --> T12
-  T8 --> T13
+
+  T5 --> T13
   T9 --> T13
+  T8 --> T13
   T10 --> T13
   T11 --> T13
-  T12 --> T13
-  T11 --> T14
+
+  T12 --> T15
+  T11 --> T12
   T13 --> T14
+  T12 --> T14
 
   %% =======================
   %% Fase 7.4 - Pruebas
   subgraph F7_4_Pruebas["Fase 7.4 - Pruebas"]
     style F7_4_Pruebas fill:#fce4ec,stroke:#000,stroke-width:1px
-    T15[T15 - Pruebas unitarias]
-    T16[T16 - Pruebas integración]
-    T17[T17 - Pruebas funcionales]
-    T18[T18 - Pruebas de usabilidad]
+    T16[T16 - Pruebas unitarias]
+    T17[T17 - Pruebas integración]
+    T18[T18 - Pruebas funcionales]
+    T19[T19 - Pruebas de usabilidad]
   end
 
-  T8 --> T15
-  T9 --> T15
-  T10 --> T15
-  T11 --> T15
-  T12 --> T15
+  T9 --> T16
+  T10 --> T16
+  T11 --> T16
+  T12 --> T16
   T13 --> T16
+
+  T14 --> T17
   T13 --> T17
-  T15 --> T17
-  T6 --> T18
-  T17 --> T18
+  T16 --> T18
+  T6 --> T19
+  T18 --> T19
 
   %% =======================
   %% Fase 7.5 - Despliegue y Documentación
   subgraph F7_5_Despliegue["Fase 7.5 - Despliegue y Documentación"]
     style F7_5_Despliegue fill:#ede7f6,stroke:#000,stroke-width:1px
-    T19[T19 - Despliegue]
-    T20[T20 - Documentación técnica]
-    T21[T21 - Manual usuario]
+    T20[T20 - Configuración entorno despliegue]
+    T21[T21 - Documentación técnica]
+    T22[T22 - Manual usuario]
   end
 
-  T13 --> T19
-  T16 --> T19
-  T4 --> T20
-  T5 --> T20
-  T13 --> T20
-  T6 --> T21
-  T17 --> T21
+  T14 --> T20
+  T17 --> T20
+  T4 --> T21
+  T5 --> T21
+  T14 --> T21
+  T6 --> T22
+  T19 --> T22
 
   %% =======================
-  %% Estilo general
+  %% Estilos generales
   classDef fase fill:#ffffff,stroke:#000,stroke-width:1px;
 
 ```
@@ -224,78 +229,91 @@ graph LR
   T2 --> T5
 
   %% =======================
-  %% Fase 7.3 - Implementación
+  %% Fase 7.3 - Implementación / Sprint 2
   subgraph F7_3_Implementacion["Fase 7.3 - Implementación"]
     style F7_3_Implementacion fill:#fff3e0,stroke:#000,stroke-width:1px
-    T8[T8 - Gestión de usuarios]:::crit
-    T9[T9 - Catálogo de películas]:::fase
-    T10[T10 - Carrito de compras]:::crit
-    T11[T11 - Procesamiento compras]:::crit
-    T12[T12 - CRUD películas]:::fase
-    T13[T13 - Integración backend-frontend]:::crit
-    T14[T14 - Envío de correos]:::crit
+    T8[T8 - Definir Archivo Arquitectura - IA]:::crit
+    T9[T9 - Gestión de usuarios]:::crit
+    T10[T10 - Catálogo de películas]:::fase
+    T11[T11 - Carrito de compras]:::crit
+    T12[T12 - Procesamiento compras]:::crit
+    T13[T13 - CRUD películas]:::crit
+    T14[T14 - Integración backend-frontend]:::crit
+    T15[T15 - Envío automático de correos]:::fase
   end
 
   T4 --> T8
-  T5 --> T8
-  T7 --> T8
-  T4 --> T9
+  T8 --> T9
   T5 --> T9
-  T8 --> T10
-  T9 --> T10
-  T8 --> T11
+  T7 --> T9
+  T4 --> T10
+  T5 --> T10
+  T9 --> T11
   T10 --> T11
-  T8 --> T12
-  T5 --> T12
-  T8 --> T13
+  T11 --> T12
   T9 --> T13
   T10 --> T13
   T11 --> T13
   T12 --> T13
-  T11 --> T14
   T13 --> T14
+  T12 --> T15
+  T11 --> T12
 
   %% =======================
   %% Fase 7.4 - Pruebas
   subgraph F7_4_Pruebas["Fase 7.4 - Pruebas"]
     style F7_4_Pruebas fill:#fce4ec,stroke:#000,stroke-width:1px
-    T15[T15 - Pruebas unitarias]:::fase
-    T16[T16 - Pruebas integración]:::fase
-    T17[T17 - Pruebas funcionales]:::fase
-    T18[T18 - Pruebas de usabilidad]:::fase
+    T16[T16 - Pruebas unitarias]:::crit
+    T17[T17 - Pruebas integración]:::crit
+    T18[T18 - Pruebas funcionales]:::crit
+    T19[T19 - Pruebas de usabilidad]:::fase
   end
 
-  T8 --> T15
-  T9 --> T15
-  T10 --> T15
-  T11 --> T15
-  T12 --> T15
+  T9 --> T16
+  T10 --> T16
+  T11 --> T16
+  T12 --> T16
   T13 --> T16
+  T14 --> T17
   T13 --> T17
-  T15 --> T17
-  T6 --> T18
-  T17 --> T18
+  T16 --> T18
+  T6 --> T19
+  T18 --> T19
 
   %% =======================
   %% Fase 7.5 - Despliegue y Documentación
   subgraph F7_5_Despliegue["Fase 7.5 - Despliegue y Documentación"]
     style F7_5_Despliegue fill:#ede7f6,stroke:#000,stroke-width:1px
-    T19[T19 - Despliegue]:::crit
-    T20[T20 - Documentación técnica]:::fase
-    T21[T21 - Manual usuario]:::fase
+    T20[T20 - Configuración entorno despliegue]:::crit
+    T21[T21 - Documentación técnica]:::fase
+    T22[T22 - Manual usuario]:::fase
   end
 
-  T13 --> T19
-  T16 --> T19
-  T4 --> T20
-  T5 --> T20
-  T13 --> T20
-  T6 --> T21
-  T17 --> T21
+  T14 --> T20
 
   %% =======================
   %% Estilos
   classDef crit fill:#ffa726,stroke:#f4511e,stroke-width:2px;
   classDef fase fill:#ffffff,stroke:#000,stroke-width:1px;
 
+```
 
+
+# Historias de Usuario vs Tareas y Fases
+
+| Historia de Usuario | Tarea(s) asociada(s) | Fase |
+|-------------------|--------------------|------|
+| HU1 – Registro y autenticación | T1, T4, T7, T9 | Análisis / Diseño / Implementación |
+| HU2 – Navegación y búsqueda de películas | T2, T4, T5, T10 | Análisis / Diseño / Implementación |
+| HU3 – Carrito de compras | T11, T9, T10 | Implementación |
+| HU4 – Procesamiento de compras | T12, T11, T9 | Implementación |
+| HU5 – Gestión de usuarios (admin) | T9, T7 | Implementación |
+| HU6 – Gestión de películas (admin) | T5, T9, T13 | Implementación |
+| HU7 – Integración frontend-backend | T14, T9, T10, T11, T12, T13 | Implementación |
+| HU8 – Envío automático de correos | T15, T12, T14 | Implementación |
+| HU9 – Pruebas de flujo principal | T16, T17, T18, T9–T14 | Pruebas |
+| HU10 – Pruebas de usabilidad | T19, T6, T18 | Pruebas / Diseño de interfaces |
+| HU11 – Despliegue del sistema | T20, T14, T17 | Despliegue |
+| HU12 – Documentación técnica | T21, T4, T5, T14 | Despliegue / Diseño / Implementación |
+| HU13 – Manual de usuario | T22, T6, T18 | Despliegue / Diseño / Pruebas |
+| HU14 – Integración con IA | T8, T4, T14 | Implementación |
