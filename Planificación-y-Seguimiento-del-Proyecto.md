@@ -33,8 +33,8 @@ A continuación se presenta la asignación de tareas a los diferentes sprints se
 **Enfoque:** Implementación de la lógica principal.
 
 **Tareas:**
-- T11. Implementación del procesamiento de compras (validación, registro, confirmación).
-- T12. Desarrollo del panel de administración y CRUD de películas.
+- T12. Implementación del procesamiento de compras (validación, registro, confirmación).
+- T13. Desarrollo del panel de administración y CRUD de películas.
 
 ---
 
@@ -42,8 +42,8 @@ A continuación se presenta la asignación de tareas a los diferentes sprints se
 **Enfoque:** Integración funcional y gráfica de los componentes.
 
 **Tareas:**
-- T13. Integración del backend con frontend.
-- T14. Envío automático de correos de confirmación.
+- T14. Integración del backend con frontend.
+- T15. Envío automático de correos de confirmación.
 
 ---
 
@@ -51,10 +51,10 @@ A continuación se presenta la asignación de tareas a los diferentes sprints se
 **Enfoque:** Implementación de funcionalidades restantes y condiciones finales.
 
 **Tareas:**
-- T15. Pruebas unitarias en backend (servicios y repositorios).
-- T16. Pruebas de integración frontend-backend.
-- T17. Pruebas funcionales de los flujos principales (registro, compra).
-- T18. Pruebas de usabilidad y validación con usuarios.
+- T16. Pruebas unitarias en backend (servicios y repositorios).
+- T17. Pruebas de integración frontend-backend.
+- T18. Pruebas funcionales de los flujos principales (registro, compra).
+- T19. Pruebas de usabilidad y validación con usuarios.
 
 ---
 
@@ -62,9 +62,9 @@ A continuación se presenta la asignación de tareas a los diferentes sprints se
 **Enfoque:** Correcciones finales y pruebas generales.
 
 **Tareas:**
-- T19. Configuración de entorno de despliegue (servidor académico).
-- T20. Documentación técnica (API, arquitectura, manual de instalación).
-- T21. Manual de usuario final.
+- T20. Configuración de entorno de despliegue (servidor académico).
+- T21. Documentación técnica (API, arquitectura, manual de instalación).
+- T22. Manual de usuario final.
 
 ---
 
