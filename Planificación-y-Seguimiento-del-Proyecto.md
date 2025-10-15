@@ -77,108 +77,91 @@ A continuación se presenta la asignación de tareas a los diferentes sprints se
 
 ```mermaid
 graph LR
+
   %% =======================
-  %% Fase 7.1 - Análisis
-  subgraph F7_1_Analisis["Fase 7.1 - Análisis"]
-    style F7_1_Analisis fill:#e0f7fa,stroke:#000,stroke-width:1px
-    T1[T1 - Revisión de requerimientos]
-    T2[T2 - Modelado ERD]
-    T3[T3 - Refinar historias]
+  %% Sprint 1 - Análisis, Diseño y Arquitectura
+  subgraph S1["Sprint 1: 27-08 al 11-09 - Analisis, Diseno y Arquitectura"]
+    style S1 fill:#e0f7fa,stroke:#000,stroke-width:1px
+    T1[T1 - Revision requerimientos y casos de uso]
+    T2[T2 - Modelado clases y base de datos ERD]
+    T3[T3 - Refinar historias de usuario]
+    T4[T4 - Definicion arquitectura frontend backend]
+    T5[T5 - Diseno base de datos relacional]
+    T6[T6 - Wireframes interfaz]
+    T7[T7 - Diseno de seguridad roles y auth]
+    T8[T8 - Archivo de Arquitectura e Integracion IA]
   end
 
   T1 --> T2
   T1 --> T3
-
-  %% =======================
-  %% Fase 7.2 - Diseño
-  subgraph F7_2_Diseno["Fase 7.2 - Diseño"]
-    style F7_2_Diseno fill:#f1f8e9,stroke:#000,stroke-width:1px
-    T4[T4 - Arquitectura frontend/backend]
-    T5[T5 - Diseño BD]
-    T6[T6 - Wireframes]
-    T7[T7 - Diseño seguridad]
-  end
-
-  T2 --> T4
-  T3 --> T6
-  T1 --> T7
-  T4 --> T7
+  T1 --> T4
   T2 --> T5
+  T3 --> T6
+  T4 --> T7
+  T4 --> T8
 
   %% =======================
-  %% Fase 7.3 - Implementación / Sprint 2
-  subgraph F7_3_Implementacion["Fase 7.3 - Implementación"]
-    style F7_3_Implementacion fill:#fff3e0,stroke:#000,stroke-width:1px
-    T8[T8 - Definir Archivo Arquitectura - Integración IA]
-    T9[T9 - Gestión de usuarios]
-    T10[T10 - Catálogo de películas]
+  %% Sprint 2 - Implementación
+  subgraph S2["Sprint 2: 12-09 al 09-10 - Implementacion de modulos"]
+    style S2 fill:#fff3e0,stroke:#000,stroke-width:1px
+    T9[T9 - Modulo gestion de usuarios]
+    T10[T10 - Catalogo de peliculas]
     T11[T11 - Carrito de compras]
-    T12[T12 - Procesamiento compras]
-    T13[T13 - CRUD películas]
-    T14[T14 - Integración backend-frontend]
-    T15[T15 - Envío automático de correos]
+    T12[T12 - Procesamiento de compras]
+    T13[T13 - Panel administracion CRUD]
+    T14[T14 - Integracion frontend backend]
+    T15[T15 - Envio correos confirmacion]
   end
 
-  %% Dependencias
-  T4 --> T8
-  T8 --> T9
-  T5 --> T9
+  T4 --> T9
   T7 --> T9
-
   T4 --> T10
   T5 --> T10
+  T6 --> T10
   T9 --> T11
   T10 --> T11
-
-  T5 --> T13
-  T9 --> T13
-  T8 --> T13
-  T10 --> T13
-  T11 --> T13
-
-  T12 --> T15
   T11 --> T12
-  T13 --> T14
+  T10 --> T13
   T12 --> T14
+  T13 --> T14
+  T9 --> T14
+  T10 --> T14
+  T11 --> T14
+  T12 --> T15
+  T14 --> T15
 
   %% =======================
-  %% Fase 7.4 - Pruebas
-  subgraph F7_4_Pruebas["Fase 7.4 - Pruebas"]
-    style F7_4_Pruebas fill:#fce4ec,stroke:#000,stroke-width:1px
-    T16[T16 - Pruebas unitarias]
-    T17[T17 - Pruebas integración]
+  %% Sprint 3 - Pruebas
+  subgraph S3["Sprint 3: 10-10 al 23-10 - Pruebas y validacion"]
+    style S3 fill:#fce4ec,stroke:#000,stroke-width:1px
+    T16[T16 - Pruebas unitarias backend]
+    T17[T17 - Pruebas integracion frontend backend]
     T18[T18 - Pruebas funcionales]
     T19[T19 - Pruebas de usabilidad]
   end
 
-  T9 --> T16
-  T10 --> T16
-  T11 --> T16
   T12 --> T16
   T13 --> T16
-
   T14 --> T17
-  T13 --> T17
+  T15 --> T18
   T16 --> T18
-  T6 --> T19
+  T17 --> T18
   T18 --> T19
 
   %% =======================
-  %% Fase 7.5 - Despliegue y Documentación
-  subgraph F7_5_Despliegue["Fase 7.5 - Despliegue y Documentación"]
-    style F7_5_Despliegue fill:#ede7f6,stroke:#000,stroke-width:1px
-    T20[T20 - Configuración entorno despliegue]
-    T21[T21 - Documentación técnica]
-    T22[T22 - Manual usuario]
+  %% Sprint 4 - Despliegue y Documentación
+  subgraph S4["Sprint 4: 24-10 al 30-10 - Despliegue y Documentacion"]
+    style S4 fill:#ede7f6,stroke:#000,stroke-width:1px
+    T20[T20 - Configuracion despliegue]
+    T21[T21 - Documentacion tecnica]
+    T22[T22 - Manual de usuario final]
   end
 
-  T14 --> T20
-  T17 --> T20
-  T4 --> T21
-  T5 --> T21
-  T14 --> T21
-  T6 --> T22
+  T19 --> T20
+  T19 --> T21
   T19 --> T22
+  T20 --> T21
+  T21 --> T22
 
   %% =======================
   %% Estilos generales
